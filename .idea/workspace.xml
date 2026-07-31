@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="07962a61-e07a-4dd6-a69d-06e7ac33533c" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/Direct-debit-API-BFF.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/graphql-settings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/docker-compose.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-application/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-application/src/main/java/ma/eai/msiboa/oc/api/application/DirectDebitMandateRestController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-application/src/main/java/ma/eai/msiboa/oc/api/application/util/LoggerUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/java/ma/eai/msiboa/oc/api/domain/MandateServiceApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/java/ma/eai/msiboa/oc/api/domain/SpringDocConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/BeanConfiguration.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/application-cloud.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/application-dev.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/init-data.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/init-schema.sql" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-container/src/main/resources/log-fwk.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/CreditorEntity/entity/CreditorEntityEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/CreditorEntity/entry/adapter/CreditorEntityRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/CreditorEntity/exception/CreditorEntityDataaccessException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/CreditorEntity/mapper/CreditorEntityDataAccessMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/CreditorEntity/repository/CreditorEntityJpaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/MandateLifecycleStatusDefinition/adapter/MandateLifecycleStatusRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/MandateLifecycleStatusDefinition/entity/MandateLifecycleStatusDefinitionEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/MandateLifecycleStatusDefinition/exception/MandateLifecycleStatusDefinitionEntityDataaccessException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/MandateLifecycleStatusDefinition/mapper/MandateLifecycleStatusDataAccessMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/MandateLifecycleStatusDefinition/repository/MandateLifecycleStatusJpaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/adapter/DirectDebitMandateRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/entity/DirectDebitMandateEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/exception/DirectDebitMandateDataaccessException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/mapper/DirectDebitMandateDataAccessMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/Mandate/repository/DirectDebitMandateJpaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/outbox/adapter/BalanceOutboxRepositoryImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/outbox/entity/VirementOutboxEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/outbox/exception/VirementOutboxNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/outbox/mapper/VirementOutboxDataAccessMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-dataaccess/src/main/java/ma/eai/msiboa/oc/api/dataaccess/outbox/repository/VirementOutboxJpaRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/DirectDebitMandateApplicationService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/config/KafkaTopicConfigData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/dto/VirementRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/exception/BalanceApplicationServiceException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/outbox/model/BalanceEventPayload.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/outbox/model/BalanceOutboxMessage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/outbox/scheduler/BalanceOutboxCleanerScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/outbox/scheduler/BalanceOutboxScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/outbox/scheduler/BalanceOutboxService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/input/message/listener/BalanceRequestMessageListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/input/message/listener/impl/BalanceRequestMessageListenerImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/output/message/publisher/BalanceResponseMessagePublisher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/output/repository/CreditorEntityRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/output/repository/DirectDebitMandateRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/ports/output/repository/MandateLifecycleStatusRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/util/ErrorConstantes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-application-service/src/main/java/ma/eai/msiboa/oc/api/domain/util/LoggerUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/MandateDomainService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/MandateDomainServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/entity/AggregateRoot.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/entity/BaseEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/entity/CreditorEntity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/entity/DirectDebitMandate.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/entity/MandateLifecycleStatusDefinition.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/event/DomainEvent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/event/VirementCancelledEvent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/event/VirementCompletedEvent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/event/VirementEvent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/event/VirementFailedEvent.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/exception/DirectDebitMandateDomainException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/exception/DirectDebitMandateNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/exception/DomainException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/util/DomainConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BalanceId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BalanceOperationId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BalanceOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BalanceStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BalanceTransactionType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BaseId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/BigDecimalAmount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/CustomerAccountReference.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/LoyaltyOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/TransferId.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/TransferOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/direct-debit-domain-core/src/main/java/ma/eai/msiboa/oc/api/domain/valueobject/VirementOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-domain/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-config-data/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-config-data/src/main/java/ma/eai/msiboa/oc/api/kafka/config/data/KafkaConfigData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-config-data/src/main/java/ma/eai/msiboa/oc/api/kafka/config/data/KafkaConsumerConfigData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-config-data/src/main/java/ma/eai/msiboa/oc/api/kafka/config/data/KafkaProducerConfigData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-consumer/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-consumer/src/main/java/ma/eai/msiboa/oc/api/kafka/consumer/KafkaConsumer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-consumer/src/main/java/ma/eai/msiboa/oc/api/kafka/consumer/config/KafkaConsumerConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/balance/TransferOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/balance/TransferRequestAvroModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/balance/TransferResponseAvroModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/loyalty/TransferOperationStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/loyalty/TransferRequestAvroModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/java/ma/eai/msiboa/oc/api/avro/model/loyalty/TransferResponseAvroModel.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/resources/avro/transfer_balance_request.avsc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/resources/avro/transfer_balance_response.avsc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/resources/avro/transfer_loyalty_request.avsc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-model/src/main/resources/avro/transfer_loyalty_response.avsc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/src/main/java/ma/eai/msiboa/oc/api/kafka/producer/KafkaMessageService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/src/main/java/ma/eai/msiboa/oc/api/kafka/producer/KafkaProducerConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/src/main/java/ma/eai/msiboa/oc/api/kafka/producer/exception/KafkaProducerException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/src/main/java/ma/eai/msiboa/oc/api/kafka/producer/service/KafkaProducer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/direct-debit-kafka-producer/src/main/java/ma/eai/msiboa/oc/api/kafka/producer/service/impl/KafkaProducerImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-kafka/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-outbox/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-outbox/src/main/java/ma/eai/msiboa/oc/api/outbox/OutboxScheduler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-outbox/src/main/java/ma/eai/msiboa/oc/api/outbox/OutboxStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-outbox/src/main/java/ma/eai/msiboa/oc/api/outbox/config/SchedulerConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-saga/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-saga/src/main/java/ma/eai/msiboa/oc/api/saga/SagaConstants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-saga/src/main/java/ma/eai/msiboa/oc/api/saga/SagaStatus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/direct-debit-saga/src/main/java/ma/eai/msiboa/oc/api/saga/SagaStep.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-infrastructure/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-messaging/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-messaging/src/main/java/ma/eai/msiboa/oc/api/messaging/listener/kafka/BalanceRequestKafkaListener.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-messaging/src/main/java/ma/eai/msiboa/oc/api/messaging/mapper/BalanceMessagingDataMapper.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-messaging/src/main/java/ma/eai/msiboa/oc/api/messaging/publisher/kafka/BalanceEventKafkaPublisher.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/direct-debit-messaging/src/main/java/ma/eai/msiboa/oc/api/messaging/util/LoggerUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Direct-debit-API-BFF/msiboa-oc-api-direct-debit/pom.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/Direct-debit-API-BFF" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3BhcaVuGwCQOck5QK3IBgvpiSEF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="07962a61-e07a-4dd6-a69d-06e7ac33533c" name="Changes" comment="" />
+      <created>1774944807387</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774944807387</updated>
+      <workItem from="1774944808338" duration="22000" />
+    </task>
+    <servers />
+  </component>
+</project>

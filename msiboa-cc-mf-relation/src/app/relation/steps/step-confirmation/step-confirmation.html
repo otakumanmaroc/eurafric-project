@@ -1,0 +1,78 @@
+<div class="step-container" *ngIf="conventionData">
+  <div class="step-header">
+    <h3 class="step-title">Récapitulatif & Validation</h3>
+    <p class="step-subtitle">Veuillez relire attentivement les informations de la convention avant de la confirmer.</p>
+  </div>
+
+  <div class="summary-grid">
+    <!-- Remettant -->
+    <div class="summary-card">
+      <div class="card-title-header">
+        <mat-icon class="card-icon">business</mat-icon>
+        <span>Informations Remettant</span>
+      </div>
+      <div class="card-body">
+        <div class="info-row">
+          <span class="info-label">Numéro Tier (Party ID)</span>
+          <span class="info-value font-medium">{{ conventionData.remitter.partyId }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Raison Sociale / Nom</span>
+          <span class="info-value font-medium">{{ conventionData.remitter.remitterName }}</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Produit -->
+    <div class="summary-card">
+      <div class="card-title-header">
+        <mat-icon class="card-icon">receipt_long</mat-icon>
+        <span>Produit Déclaré</span>
+      </div>
+      <div class="card-body">
+        <div class="info-row">
+          <span class="info-label">Type de Produit</span>
+          <span class="info-value">
+            <span class="badge-type">{{ conventionData.product.productType }}</span>
+          </span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Nom du Produit</span>
+          <span class="info-value font-medium">{{ conventionData.product.productName }}</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Recyclage</span>
+          <span class="info-value font-medium">{{ conventionData.product.recyclingDaysCount || '0' }} jours</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Liste des Comptes -->
+    <div class="summary-card full-row">
+      <div class="card-title-header">
+        <mat-icon class="card-icon">account_balance</mat-icon>
+        <span>Comptes Associés ({{ conventionData.accounts.length }})</span>
+      </div>
+      <div class="card-body no-padding">
+        <div class="account-badge-grid">
+          <div class="account-badge" *ngFor="let acc of conventionData.accounts">
+            <mat-icon class="acc-icon">credit_card</mat-icon>
+            <div class="acc-details">
+              <span class="acc-rib font-mono">{{ acc.rib }}</span>
+              <span class="acc-codes">Ville: {{ acc.cityCode || '—' }} | Guichet: {{ acc.branchCode || '—' }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step-footer-actions">
+    <button mat-stroked-button (click)="onPrevious()">
+      <mat-icon>arrow_back</mat-icon> Précédent
+    </button>
+    <button mat-raised-button color="accent" class="btn-confirm" (click)="onConfirm()">
+      <mat-icon>check_circle</mat-icon> Confirmer et Enregistrer la Convention
+    </button>
+  </div>
+</div>

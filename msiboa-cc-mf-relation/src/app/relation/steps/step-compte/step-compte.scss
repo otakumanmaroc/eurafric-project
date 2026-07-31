@@ -1,0 +1,133 @@
+.step-container {
+  padding: 1rem 0.5rem;
+}
+
+.step-header {
+  margin-bottom: 2rem;
+  .step-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0 0 0.25rem 0;
+  }
+  .step-subtitle {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    margin: 0;
+  }
+}
+
+/* Grille alignée moderne */
+.inline-form-grid {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr 1fr 1.5fr;
+  gap: 1rem;
+  align-items: start;
+  margin-bottom: 2.5rem;
+}
+
+.add-btn-wrapper {
+  height: 56px; /* S'aligne parfaitement avec les mat-form-fields outline */
+  display: flex;
+  align-items: center;
+}
+
+.add-btn {
+  height: 48px !important;
+  width: 100%;
+  border-radius: var(--radius-md) !important;
+}
+
+/* Style Tableau */
+.accounts-section {
+  margin-bottom: 2.5rem;
+}
+
+.section-badge-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+
+  .badge {
+    background: #eff6ff;
+    color: var(--primary-color);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+  }
+}
+
+.table-responsive {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.modern-table {
+  width: 100%;
+  box-shadow: none !important;
+
+  th {
+    background-color: #f8fafc !important;
+    font-weight: 600 !important;
+    color: var(--text-muted) !important;
+    font-size: 0.75rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 16px !important;
+  }
+
+  td {
+    padding: 14px 16px !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    font-size: 0.875rem;
+  }
+}
+
+.font-mono {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+.delete-action-btn {
+  color: #ef4444 !important;
+  &:hover {
+    background-color: rgba(239, 68, 68, 0.05) !important;
+  }
+}
+
+/* État vide */
+.empty-accounts-card {
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 3rem 1.5rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+
+  .empty-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .empty-text {
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0 0 0.25rem 0;
+  }
+  .empty-subtext {
+    font-size: 0.8125rem;
+    color: var(--text-muted);
+    margin: 0;
+  }
+}
+
+.step-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-color);
+}

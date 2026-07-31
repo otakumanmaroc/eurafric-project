@@ -1,0 +1,9 @@
+.step-container { padding: 1rem; }
+.step-title { margin-bottom: 1.5rem; color: #004b87; border-bottom: 2px solid #eee; padding-bottom: 0.5rem; }
+.grid-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.full-row { grid-column: 1 / -1; }
+.step-actions { display: flex; justify-content: center; gap: 1rem; margin-top: 2rem; }

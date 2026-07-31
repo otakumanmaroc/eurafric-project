@@ -1,0 +1,73 @@
+<div class="step-container">
+  <h3 class="step-title">Création Produit Remettant</h3>
+
+  <form [formGroup]="form" class="step-form grid-form">
+
+    <mat-form-field appearance="outline" class="full-row">
+      <mat-label>Type Produit</mat-label>
+      <mat-select formControlName="productType">
+        <mat-option value="Virement">Virement</mat-option>
+        <mat-option value="Prelevement">Prélèvement</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Nom Produit</mat-label>
+      <input matInput formControlName="productName" placeholder="Ex: TEST PR2" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Date de Création</mat-label>
+      <input matInput type="date" formControlName="productCreationDate" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Nombre de jour de Recyclage</mat-label>
+      <input matInput type="number" formControlName="recyclingDaysCount" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Validation Automatique</mat-label>
+      <mat-select formControlName="autoValidationIndicator">
+        <mat-option value="Oui">Oui</mat-option>
+        <mat-option value="Non">Non</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Credit Immediat Client BMCE</mat-label>
+      <mat-select formControlName="internalImmediateCredit">
+        <mat-option value="Oui">Oui</mat-option>
+        <mat-option value="Non">Non</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Contrôle Solde</mat-label>
+      <mat-select formControlName="preDebitBalanceControl">
+        <mat-option value="Oui">Oui</mat-option>
+        <mat-option value="Non">Non</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Période d'échange début (H)</mat-label>
+      <input matInput formControlName="exchangePeriodStart" />
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Période d'échange Fin (H)</mat-label>
+      <input matInput formControlName="exchangePeriodEnd" />
+    </mat-form-field>
+
+  </form>
+
+  <div class="step-actions">
+    <button mat-stroked-button (click)="onPrevious()">
+      <mat-icon>arrow_back</mat-icon> Précédent
+    </button>
+    <button mat-raised-button color="primary" (click)="onNext()">
+      Suivant <mat-icon>arrow_forward</mat-icon>
+    </button>
+  </div>
+</div>

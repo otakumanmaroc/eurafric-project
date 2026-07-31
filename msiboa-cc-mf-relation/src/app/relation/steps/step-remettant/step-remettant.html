@@ -1,0 +1,34 @@
+<!-- src/app/relation/steps/step-remettant/step-remettant.html -->
+
+<div class="step-container">
+  <h3 class="step-title">Saisie Remettant</h3>
+
+  <form [formGroup]="form" class="step-form">
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Numéro Tier</mat-label>
+      <input matInput formControlName="partyId" placeholder="Ex: 5200001325504" maxlength="13" />
+      <mat-error *ngIf="form.get('partyId')?.hasError('required')">
+        Le numéro tier est obligatoire
+      </mat-error>
+      <mat-error *ngIf="form.get('partyId')?.hasError('maxlength')">
+        Maximum 13 caractères
+      </mat-error>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Nom Remettant</mat-label>
+      <input matInput formControlName="remitterName" placeholder="Ex: CONFECTION CHARIF" />
+      <mat-error *ngIf="form.get('remitterName')?.hasError('required')">
+        Le nom remettant est obligatoire
+      </mat-error>
+    </mat-form-field>
+
+  </form>
+
+  <div class="step-actions">
+    <button mat-raised-button color="primary" (click)="onNext()">
+      Suivant <mat-icon>arrow_forward</mat-icon>
+    </button>
+  </div>
+</div>

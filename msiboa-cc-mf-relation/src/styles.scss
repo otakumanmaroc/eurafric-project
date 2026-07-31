@@ -1,0 +1,50 @@
+/* ==========================================================================
+   CHARTE GRAPHIQUE MODERNE (OVERRIDE DESIGN SYSTEM)
+   ========================================================================== */
+:root {
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --bg-app: #f8fafc;
+  --surface-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+  --success-color: #10b981;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+}
+
+body {
+  background-color: var(--bg-app);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  margin: 0;
+}
+
+/* Modernisation subtile des Inputs Angular Material (Outline) */
+.mat-mdc-text-field-wrapper {
+  background-color: var(--surface-card) !important;
+  border-radius: var(--radius-md) !important;
+}
+
+.mdc-notched-outline__leading,
+.mdc-notched-outline__notch,
+.mdc-notched-outline__trailing {
+  border-color: var(--border-color) !important;
+}
+
+/* Boutons Material Modernisés */
+.mat-mdc-raised-button.mat-primary {
+  background-color: var(--primary-color) !important;
+  border-radius: var(--radius-md) !important;
+  font-weight: 500 !important;
+  &:hover {
+    background-color: var(--primary-hover) !important;
+  }
+}
+
+.mat-mdc-stroked-button {
+  border-color: var(--border-color) !important;
+  border-radius: var(--radius-md) !important;
+  color: var(--text-main) !important;
+}
